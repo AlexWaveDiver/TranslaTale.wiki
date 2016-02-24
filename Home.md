@@ -1,1 +1,1 @@
-Welcome to the TranslaTale wiki!
+Welcome to the **TranslaTale wiki**!
