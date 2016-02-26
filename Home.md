@@ -1,4 +1,4 @@
-![Banner](https://www.dropbox.com/s/6d3fga9fom106xg/ribbon.png?dl=1)
+![Banner](https://www.dropbox.com/s/x090e61oa4ninla/ribbon.png?dl=1)
 
 ***
 
