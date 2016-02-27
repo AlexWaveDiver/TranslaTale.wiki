@@ -29,3 +29,6 @@ TranslaTale has a search box built in, so you can easily find text in the base f
 You can insert a bookmark at any line to save your position with the Bookmarks>Add bookmark option. If you come back next time, you can just go to Bookmarks>List bookmarks, and resume from where you left off.
 
 ![Bookmarks](https://www.dropbox.com/s/5ha3bylnoz4af9f/bookmarks.PNG?dl=1)
+
+# Exporting
+Sorry, exporting in 0.8 hasn't actually worked for me, so I can't make a tutorial. If you know how it's done, you can edit this page and share your knowledge. However, if you want to use 0.9, which makes it a lot easier to export, I've made a [pre-release](https://github.com/daem-on/TranslaTale/releases/tag/0.9pre). Keep in mind that this is not a full release, and it might have unfinished features and bugs: please backup your files.
