@@ -31,4 +31,10 @@ You can insert a bookmark at any line to save your position with the Bookmarks>A
 ![Bookmarks](https://www.dropbox.com/s/5ha3bylnoz4af9f/bookmarks.PNG?dl=1)
 
 # Exporting
-Sorry, exporting in 0.8 hasn't actually worked for me, so I can't make a tutorial. If you know how it's done, you can edit this page and share your knowledge. However, if you want to use 0.9, which makes it a lot easier to export, I've made a [pre-release](https://github.com/daem-on/TranslaTale/releases/tag/0.9pre). Keep in mind that this is not a full release, and it might have unfinished features and bugs: please backup your files.
+You'll need:
+* your Undertale data.win file
+* UTFonts.win (follow [this tutorial](https://github.com/AlexWaveDiver/TranslaTale/wiki/Adding-custom-glyphs) for more information)
+* Your GFX folder (just unpack the sprites into a folder)
+* Your strings file
+
+Click on Tools > Gliph/Project repack, set the corresponding files-folders and press "save". Done!
