@@ -15,7 +15,7 @@ Use the Tools>Dump Images option and select the same `data.win` to extract the i
 
 ![Images](https://www.dropbox.com/s/i2fyanes1mq1bbz/images.PNG?dl=1)
 
-#Editing
+# Editing
 Using TranslaTale is really easy and intuitive. To open a project, go to File>Open. When it says "Open base file" in the window title, open the `strings.txt` file that you extracted in the previous tutorial. For the "Open translation file", open the copy of `strings.txt`, you will be saving your translations into this one, the other file will stay the same. With your project open (it should take a second to open it), you can start translating. The red lines have not yet been translated. Select a line and start typing into the text box in the middle-bottom. As you can see, the preview updates as you type. You can add a face to the preview or change the font to see exactly how the text would look like in the game. When a line has been translated, it turns green. The status indicator on the bottom tells you how many lines have been translated and how many are not.
 
 ![Screenshot](https://www.dropbox.com/s/xmgodw4kwd6l7v3/screenshot.PNG?dl=1)
